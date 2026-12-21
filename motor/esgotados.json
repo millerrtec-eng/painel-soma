@@ -1,84 +1,84 @@
 {
- "lido_em": "2026-12-14T13:22",
- "fonte": "Admin da Melonn, Reportes > Ventas, estado 'Con agotado' (01/11–14/12): 160 pedidos (Bogotá 101, Medellín 30, Cali 15, Barranquilla 14); unidades esgotadas: Frutos Rojos 211",
+ "lido_em": "2026-12-21T11:06",
+ "fonte": "Admin da Melonn, Reportes > Ventas, estado 'Con agotado' (01/11–21/12): 994 pedidos (Bogotá 645, Medellín 168, Cali 104, Barranquilla 77); unidades esgotadas: Frutos Rojos 1601",
  "regra": "[esgotados, disponível Shopify da bodega na hora da leitura]. O painel desconta os esgotados do disponível da bodega. Se o disponível subir mais de 20 un. acima da base, a Melonn recebeu mercadoria e atendeu a fila: o desconto deixa de valer. Se o disponível cair abaixo da base, essa queda sai do desconto (a Melonn reservou esses pedidos com o estoque que já estava lá). Troque este arquivo a cada nova leitura de esgotados.",
  "pedidos": {
-  "Bogotá": 101,
-  "Medellín": 30,
-  "Cali": 15,
-  "Barranquilla": 14
+  "Bogotá": 645,
+  "Medellín": 168,
+  "Cali": 104,
+  "Barranquilla": 77
  },
- "periodo": "01/11–14/12",
+ "periodo": "01/11–21/12",
  "skus": {
   "p": {
    "Bogotá": [
     0,
-    14653
+    16727
    ],
    "Medellín": [
     0,
-    5339
+    5933
    ],
    "Cali": [
     0,
-    3614
+    3273
    ],
    "Barranquilla": [
     0,
-    1945
+    2056
    ]
   },
   "n": {
    "Bogotá": [
     0,
-    9330
+    7796
    ],
    "Medellín": [
     0,
-    3587
+    3966
    ],
    "Cali": [
     0,
-    2191
+    1942
    ],
    "Barranquilla": [
     0,
-    1847
+    1640
    ]
   },
   "s": {
    "Bogotá": [
     0,
-    15546
+    13674
    ],
    "Medellín": [
     0,
-    5557
+    5186
    ],
    "Cali": [
     0,
-    3070
+    2839
    ],
    "Barranquilla": [
     0,
-    1460
+    1258
    ]
   },
   "r": {
    "Bogotá": [
-    135,
+    1099,
     0
    ],
    "Medellín": [
-    37,
-    0
+    232,
+    789
    ],
    "Cali": [
-    19,
+    145,
     0
    ],
    "Barranquilla": [
-    20,
+    125,
     0
    ]
   }
